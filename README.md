@@ -2,7 +2,7 @@
 
 Electronics & Communication Engineer | Aspiring Data & AI Professional
 
-I have one year of experience in Production at **Mahindra & Mahindra**, where I worked on production operations, process monitoring, process improvement, operational efficiency and handling operational data. 
+I have one year of experience in Production at **Mahindra & Mahindra**, where I worked on process monitoring, process improvement, operational efficiency and operational data. 
 
 Building my career in technology, with a focus on AI that reduces manual work and turns messy data into decisions.
 
