@@ -1,17 +1,18 @@
-# Hi there 👋, I'm Prachi Sachdeva
+# Hi, I'm Prachi Sachdeva 👋
 
-I'm passionate about turning data into meaningful insights that support data-driven decision-making, process improvement, and operational efficiency.
+Electronics & Communication Engineer | Aspiring Data & AI Professional
 
-🎯 **Current Focus:** Transforming raw data into actionable business insights through interactive dashboards and visualizations using Power BI and Excel, while leveraging SQL and Python for data extraction, analysis, and automation.
+I have one year of experience in Production at **Mahindra & Mahindra**, where I worked on production operations, process monitoring, process improvement, operational efficiency and handling operational data. After a career break to prepare for competitive exams, I'm now building my career in technology, with a focus on AI that reduces manual work and turns messy data into decisions.
 
-I'm also exploring AI tools and workflow automation using n8n to streamline business processes, reduce manual tasks, and improve operational efficiency.
+## 🔭 What I'm Working On
+- Building practical projects that solve real-world problems
+- Exploring AI tools, agents, and workflow automation
+- Strengthening my analytical and technical skills
+- Learning and experimenting with emerging technologies
+  
+I believe in continuous learning, practical implementation, and turning ideas into meaningful solutions.
 
-**About Me:** I started my career in manufacturing, where I gained hands-on experience tracking operational data and monitoring production processes. Today, I'm combining that industry experience with data analytics, visualization, and AI-powered automation.
-
-📊 From tracking production on the shop floor to building dashboards, identifying trends, and exploring intelligent automation, my journey has evolved from monitoring operations to enabling data-driven decisions.
-
-🚀 I'm passionate about bridging the gap between operations, data analytics, and AI to solve real-world business problems.
-
+🚀 Always learning, building, and exploring new possibilities!
 ---
 ## 💻 Technical Skills:
 
