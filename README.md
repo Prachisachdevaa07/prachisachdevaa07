@@ -6,13 +6,6 @@ I have one year of experience in Production at **Mahindra & Mahindra**, where I 
 
 Building my career in technology, with a focus on AI that reduces manual work and turns messy data into decisions.
 
-## 🔭 What I'm Working On
-- Building practical projects that solve real-world problems
-- Exploring AI tools, agents, and workflow automation
-- Strengthening my analytical and technical skills
-- Learning and experimenting with emerging technologies
-  
-I believe in continuous learning, practical implementation, and turning ideas into meaningful solutions.
 
 ---
 ## 💻 Technical Skills:
