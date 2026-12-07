@@ -1,7 +1,7 @@
 # Hi, I'm Prachi Sachdeva 👋
 
 ## 🎯 My Focus: 
-I'm building my career in technology, with a focus on using data and Artificial Intelligence to solve business problems, reduce manual effort, and improve decision-making. I'm interested in **Agentic AI** — systems that go beyond answering questions to reasoning, planning, interacting with tools, and taking action.
+I'm building my career in technology, with a focus on using Artificial Intelligence to solve business problems, reduce manual effort, and turn messy data into decisions. I'm interested in **Agentic AI** — systems that go beyond answering questions to reasoning, planning, interacting with tools, and taking action.
 
 ## 🚀 About Me
 - 🎓 Earned **Oracle Certified Foundations Associate – Agentic AI (2026)** — Exam Code: `1Z0-1157-26`
