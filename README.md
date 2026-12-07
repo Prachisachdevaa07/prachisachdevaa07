@@ -1,11 +1,8 @@
 # Hi, I'm Prachi Sachdeva 👋
 
-Electronics & Communication Engineer | Aspiring Data & AI Professional
-
-I have one year of experience in Production at **Mahindra & Mahindra**, where I worked on process monitoring, process improvement, operational efficiency and operational data. 
-
 Building my career in technology, with a focus on AI that reduces manual work and turns messy data into decisions.
 
+I am particularly interested in Agentic AI: systems that go beyond answering questions to reasoning, planning, and taking action. I recently earned the **Oracle Certified Foundations Associate – Agentic AI (2026)** certification, and I am now applying these concepts using LangChain and the Model Context Protocol (MCP). My goal is to turn complex, repetitive processes into simple, automated workflows that support better decisions.
 
 ---
 ## 💻 Technical Skills:
