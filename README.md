@@ -34,7 +34,6 @@ I'm building my career in Artificial Intelligence, with a focus on developing in
 
 I'm working on practical projects involving:
 
-- AI Agent Development
 - Workflow Automation using n8n
 - Python-based solutions
 - SQL-based data analysis
