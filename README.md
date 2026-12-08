@@ -1,6 +1,6 @@
 # Hi, I'm Prachi Sachdeva 👋
 
-### Aspiring AI & Agentic AI Professional | AI Agents | AI Automation
+### Agentic AI | AI Agents | AI Automation
 
 ## 🎯 My Focus
 
