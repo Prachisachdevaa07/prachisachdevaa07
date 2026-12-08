@@ -1,46 +1,52 @@
 # Hi, I'm Prachi Sachdeva 👋
 
-## 🎯 My Focus: 
-I'm building my career in technology, with a focus on using Artificial Intelligence to solve business problems, reduce manual effort, and turn messy data into decisions. I'm interested in **Agentic AI** — systems that go beyond answering questions to reasoning, planning, interacting with tools, and taking action.
+### Aspiring AI & Agentic AI Professional | AI Agents | AI Automation
+
+## 🎯 My Focus
+
+I'm building my career in Artificial Intelligence, with a focus on developing intelligent solutions that solve real-world business problems, reduce manual effort, and improve operational efficiency. I'm interested in **Agentic AI** — systems that go beyond answering questions to reasoning, planning, interacting with tools, and taking action.
 
 ## 🚀 About Me
-- 🎓 Earned **Oracle Certified Foundations Associate – Agentic AI (2026)** — Exam Code: `1Z0-1157-26`
+
+- 🎓 **Oracle Certified Foundations Associate – Agentic AI (2026)**
 - 🤖 Exploring AI Agents, Agentic AI, LangChain, MCP, and AI Automation.
 - 💻 Hands-on experience with Python, SQL, Excel, and Power BI.
-- ⚙️ Building AI agent projects using n8n
-- 📚 Continuously learning and building practical solutions.
+- ⚙️ Building AI agent and workflow automation projects using n8n.
+- 📚 Continuously learning and developing practical AI solutions.
+
+## 💻 Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+## 🛠️ Tools & Technologies
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Currently Exploring:** AI Agents | Agentic AI | MCP | LangChain | AI Automation
+
+## 📂 Projects
+
+I'm working on practical projects involving:
+
+- AI Agent Development
+- Workflow Automation using n8n
+- Python-based solutions
+- SQL-based data analysis
+- Power BI dashboards
+
+Explore my repositories to see my learning and projects in action.
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 ---
-## 💻 Technical Skills:
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Python%20-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-</p>
-
-## 🛠️ Tools:
-
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> 
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-</p>
-
-## 🤝 Connect with me:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/prachisachdevaa07/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:prachisachdeva02@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-🔗 **LinkedIn:** [https://www.linkedin.com/in/prachisachdevaa07/](https://www.linkedin.com/in/prachisachdevaa07/)
-
-📧 **Email:** [prachisachdeva02@gmail.com](mailto:prachisachdeva02@gmail.com)
+*Exploring AI. Building solutions. Creating impact.*
